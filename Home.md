@@ -1,6 +1,6 @@
 Welcome to the Learn-GitHub wiki!
 This is possible
-  # header 1
+# header 1
 ## header 2
 ### header 3
 Text **bold** _italic_ 
