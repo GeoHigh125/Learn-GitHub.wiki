@@ -14,5 +14,5 @@ A numbered list
 > A blog note
 
 ***
-<htttp://www.cimic-coe.org>
+<http://www.cimic-coe.org>
 
